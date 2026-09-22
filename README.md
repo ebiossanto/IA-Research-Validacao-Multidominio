@@ -6,7 +6,7 @@
 
 **Ferramentas utilizadas:** Gemini MiMo V2.5, GPT 5.6 Copilot, Opencode
 
-**Autor:** Euzebio Santos — Estudante, entusiasta e pesquisador
+**Autor:** Euzébio Soares dos Santos — Estudante, entusiasta e pesquisador
 
 
 [![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/academic-cv?utm_source=github&utm_medium=readme&utm_content=preview)
